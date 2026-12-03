@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T12:10:42.945545+00:00",
+  "last_updated": "2026-12-03T16:12:46.657434+00:00",
   "findings": [
     {
       "id": "Citigroup::/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747",
@@ -1180,6 +1180,36 @@
       "location": "London, United Kingdom",
       "detected": "2026-11-24T23:20:55.845782+00:00",
       "source": "greenhouse"
+    },
+    {
+      "id": "Citigroup::/job/Budapest--Hungary/Technology---Infrastructure--Summer-Analyst--Hungary---Budapest--2027_261006351",
+      "company": "Citigroup",
+      "role": "Technology - Infrastructure, Summer Analyst, Hungary - Budapest, 2027",
+      "track": 5,
+      "url": "https://citi.wd5.myworkdayjobs.com/job/Budapest--Hungary/Technology---Infrastructure--Summer-Analyst--Hungary---Budapest--2027_261006351",
+      "location": "Budapest  Hungary",
+      "detected": "2026-12-03T16:12:46.657434+00:00",
+      "source": "workday"
+    },
+    {
+      "id": "Citigroup::/job/Budapest--Hungary/Technology---Cybersecurity--Summer-Analyst--Hungary---Budapest--2027_261006458",
+      "company": "Citigroup",
+      "role": "Technology - Cybersecurity, Summer Analyst, Hungary - Budapest, 2027",
+      "track": 5,
+      "url": "https://citi.wd5.myworkdayjobs.com/job/Budapest--Hungary/Technology---Cybersecurity--Summer-Analyst--Hungary---Budapest--2027_261006458",
+      "location": "Budapest  Hungary",
+      "detected": "2026-12-03T16:12:46.657434+00:00",
+      "source": "workday"
+    },
+    {
+      "id": "Citigroup::/job/Seef--Bahrain/Technology---Application-Development--Summer-Analyst--Bahrain-2027_261005063",
+      "company": "Citigroup",
+      "role": "Technology - Application Development, Summer Analyst, Bahrain 2027",
+      "track": 5,
+      "url": "https://citi.wd5.myworkdayjobs.com/job/Seef--Bahrain/Technology---Application-Development--Summer-Analyst--Bahrain-2027_261005063",
+      "location": "Seef  Bahrain",
+      "detected": "2026-12-03T16:12:46.657434+00:00",
+      "source": "workday"
     }
   ]
 }
