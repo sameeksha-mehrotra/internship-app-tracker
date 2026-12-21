@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T18:06:20.428136+00:00",
+  "last_updated": "2026-12-21T21:55:06.679309+00:00",
   "findings": [
     {
       "id": "Citigroup::/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747",
@@ -1209,6 +1209,46 @@
       "url": "https://citi.wd5.myworkdayjobs.com/job/Seef--Bahrain/Technology---Application-Development--Summer-Analyst--Bahrain-2027_261005063",
       "location": "Seef  Bahrain",
       "detected": "2026-12-03T16:12:46.657434+00:00",
+      "source": "workday"
+    },
+    {
+      "id": "Citigroup::/job/Amsterdam--Netherlands/Banking--Commercial-Banking--Summer-Analyst--Amsterdam---The-Netherlands-2027_26993571",
+      "company": "Citigroup",
+      "role": "Banking, Commercial Banking, Summer Analyst, Amsterdam - The Netherlands 2027",
+      "track": 5,
+      "url": "https://citi.wd5.myworkdayjobs.com/job/Amsterdam--Netherlands/Banking--Commercial-Banking--Summer-Analyst--Amsterdam---The-Netherlands-2027_26993571",
+      "location": "Amsterdam  Netherlands",
+      "detected": "2026-12-21T21:55:06.679309+00:00",
+      "source": "workday"
+    },
+    {
+      "id": "Citigroup::/job/Taguig--Philippines/Technology--Cyber-Security--Summer-Analyst--Internship---Philippines-2027_261002901",
+      "company": "Citigroup",
+      "role": "Technology- Cyber Security, Summer Analyst (Internship), Philippines 2027",
+      "track": 5,
+      "url": "https://citi.wd5.myworkdayjobs.com/job/Taguig--Philippines/Technology--Cyber-Security--Summer-Analyst--Internship---Philippines-2027_261002901",
+      "location": "Taguig  Philippines",
+      "detected": "2026-12-21T21:55:06.679309+00:00",
+      "source": "workday"
+    },
+    {
+      "id": "Citigroup::/job/Irving-Texas-United-States/Technology--Application-Development--Summer-Analyst--Irving---USA--2027_261003288",
+      "company": "Citigroup",
+      "role": "Technology, Application Development, Summer Analyst, Irving - USA, 2027",
+      "track": 5,
+      "url": "https://citi.wd5.myworkdayjobs.com/job/Irving-Texas-United-States/Technology--Application-Development--Summer-Analyst--Irving---USA--2027_261003288",
+      "location": "Irving Texas United States",
+      "detected": "2026-12-21T21:55:06.679309+00:00",
+      "source": "workday"
+    },
+    {
+      "id": "Citigroup::/job/Jacksonville-Florida-United-States/Technology--Application-Development--Summer-Analyst--Jacksonville---USA--2027_261004418",
+      "company": "Citigroup",
+      "role": "Technology, Application Development, Summer Analyst, Jacksonville - USA, 2027",
+      "track": 5,
+      "url": "https://citi.wd5.myworkdayjobs.com/job/Jacksonville-Florida-United-States/Technology--Application-Development--Summer-Analyst--Jacksonville---USA--2027_261004418",
+      "location": "Jacksonville Florida United States",
+      "detected": "2026-12-21T21:55:06.679309+00:00",
       "source": "workday"
     }
   ]
