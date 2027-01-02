@@ -1,5 +1,5 @@
 {
-  "last_run": "2027-01-01T21:06:49.048843+00:00",
+  "last_run": "2027-01-02T19:12:08.944830+00:00",
   "companies": {
     "McKinsey & Company": {
       "seen_ids": [],
@@ -7,7 +7,7 @@
     },
     "BCG": {
       "seen_ids": [],
-      "hash": "be822e94688d99b1f5fc1679495db7b53c54564388757cd69acd4d3e2e8cffb7"
+      "hash": "e2c51dc9d3b01a87b955ed8e8fcb81ec4dbbdf00ae918b787296ab0e44a7323a"
     },
     "Bain & Company": {
       "seen_ids": [],
@@ -15,7 +15,7 @@
     },
     "Deloitte": {
       "seen_ids": [],
-      "hash": "d46c52b6638e9ae18dea1b896f0335ed3f4d90f018b8558e4b74ab6def3399b1"
+      "hash": "aa0962c42ef6a8b70bb58d42e0249519692c29fc7b49a20a20d6ea9b5076a7ce"
     },
     "PwC Strategy&": {
       "seen_ids": [],
@@ -23,11 +23,11 @@
     },
     "KPMG Advisory": {
       "seen_ids": [],
-      "hash": "f1d035520a68c4ebfa5778b882ba3ee6bb833fc5cba6e47ba4128f4f1b885a31"
+      "hash": "05aee51b650289949c653fa9bced6c5089604bb02ef76426755a80c08d07957e"
     },
     "EY-Parthenon": {
       "seen_ids": [],
-      "hash": "86e114f545cc548cca99c785edbe590fcce0887127a367639876edff4d6b6655"
+      "hash": "d211a2ae36e3342a48d8211a19f33abb1caef4774516a5f5f6178e238c077607"
     },
     "Oliver Wyman": {
       "seen_ids": [],
@@ -35,11 +35,11 @@
     },
     "LEK Consulting": {
       "seen_ids": [],
-      "hash": "75983c6f70e1c4cebe24bbe64663f8a4b7bfda8d82056b676ecff61920f090d4"
+      "hash": "fb9f030d7fe5c7679c3a16e98d8ae7329955fce29b845fbd576f013df18e3795"
     },
     "Accenture Strategy": {
       "seen_ids": [],
-      "hash": "1c0000f46c099ff7a2dd2f4f923f66b7d397103f8e36f2c3d4fd1dbdb2b59e1a"
+      "hash": "85fae656a1ce19a83c3408f9b565dce26ef6f2316585fa7a962ed8a55f3e5510"
     },
     "Goldman Sachs": {
       "seen_ids": [],
@@ -55,7 +55,7 @@
     },
     "Bank of America": {
       "seen_ids": [],
-      "hash": "2a0f9837cf5036126b42ae2004c72824a2ee3ee35bd5e773eea24814412fdeca"
+      "hash": "451c8098277b15dddee70e76a4e4e98d32ec6afa2eb98e89ff355a5373abac20"
     },
     "Citigroup": {
       "seen_ids": [
@@ -163,7 +163,7 @@
     },
     "Barclays": {
       "seen_ids": [],
-      "hash": "3aa5e7cff762378290bddaeb866d449ae659efd0bbde9942334ffabe576b05ad"
+      "hash": "bea0ccbc0ab60a746a5bab2a14b507d87edd67927ec743ca1c224b72e1b8f8ef"
     },
     "Deutsche Bank": {
       "seen_ids": [],
@@ -183,7 +183,7 @@
     },
     "KKR": {
       "seen_ids": [],
-      "hash": "cad07b2b14ec054a585a98835e5b2f7a5336576ea8e02676e6d3d93852152883"
+      "hash": "e79efd48729a4fe362025044cdcb8e3ec8be4492923ec410867390f216140688"
     },
     "Citadel": {
       "seen_ids": [],
@@ -191,7 +191,7 @@
     },
     "Point72": {
       "seen_ids": [],
-      "hash": "9cc87da4916a5e0b85234c516f9d7c0d79f9c214678d6295bf9d59aa6b9dbd48"
+      "hash": "bf060e031d5a7ab4eb3d66439470574c2c332712a3e191723cda707206ec64db"
     },
     "Jane Street": {
       "seen_ids": [],
@@ -203,11 +203,11 @@
     },
     "Fidelity": {
       "seen_ids": [],
-      "hash": "8e95d1a1f5243aec67b9e3f9b3b22ada2581b512f4c727605ead63ce2ebddb2c"
+      "hash": "ed2bbf60aadc81608bac945b98f6d854158136db2a833a6e474a2a9e085830a8"
     },
     "Google (BOLD / gTech)": {
       "seen_ids": [],
-      "hash": "ef0cfc624c8a52d2bff0eb41e64dee77fcbbee2431aaede241d6c0a1445793ca"
+      "hash": "b73804e696dec2bdf0269d0429658de3918e9752d8f64fe8066844bd339f39ee"
     },
     "Salesforce": {
       "seen_ids": [],
@@ -215,54 +215,54 @@
     },
     "Databricks": {
       "seen_ids": [
-        "8012818002",
-        "6865704002",
-        "6866549002",
-        "6544386002",
-        "8959902002",
-        "8750820002",
-        "8012658002",
-        "8133727002",
-        "8847738002",
-        "8133710002",
-        "8145800002",
-        "8847747002",
-        "6866538002",
-        "8863326002",
-        "8787352002",
-        "7640776002",
         "7586263002",
-        "8627551002",
-        "5646866002",
-        "8975456002",
-        "8133715002",
-        "8145776002",
-        "8459026002",
-        "6865687002",
-        "8133691002",
-        "8688875002",
-        "8717004002",
-        "7011263002",
-        "8337425002",
-        "6866531002",
-        "6866534002",
+        "8787352002",
         "7640764002",
-        "6883068002",
-        "8843577002",
-        "6865698002",
-        "8732364002",
+        "8133715002",
+        "8959902002",
+        "8337425002",
+        "8145800002",
+        "8750820002",
+        "8847738002",
+        "8863326002",
+        "6865704002",
+        "6886281002",
+        "5646866002",
+        "8847747002",
         "8863328002",
-        "6886281002"
+        "8627551002",
+        "8688875002",
+        "6866549002",
+        "8133691002",
+        "8133710002",
+        "6865698002",
+        "6866531002",
+        "8145776002",
+        "8732364002",
+        "8717004002",
+        "6883068002",
+        "6866534002",
+        "7640776002",
+        "6865687002",
+        "7011263002",
+        "8843577002",
+        "6544386002",
+        "8012658002",
+        "8459026002",
+        "8975456002",
+        "8133727002",
+        "6866538002",
+        "8012818002"
       ],
       "hash": null
     },
     "Cohere": {
       "seen_ids": [],
-      "hash": "41cc414d3d88bf5db8235f12af3561a17642e0e94eccfce44b2213471be87459"
+      "hash": "e9c6c18e37296a42e8a23af5a10ee1f06923b71f230f963303f46a21f4e885dc"
     },
     "AWS (Amazon)": {
       "seen_ids": [],
-      "hash": "09fb9aa6ea5c1ac8ab9d66735205071fd78fb5a6633ecac37bf379681905ce29"
+      "hash": "fe3db0a8487844563d60fa4092b3e077b60dda9bc5300a5fd4ad21c9579072e5"
     }
   }
 }
